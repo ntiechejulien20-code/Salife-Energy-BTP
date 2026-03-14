@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salife Energy & BTP- Climatiseurs et Électroménagers</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Particules d'arrière-plan animées -->
+    <div class="particles-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <header>
+        <h1 class="animated-title">Salife Energy & BTP</h1>
+        <nav class="bar">
+            <a href="#" class="nav-link">Accueil</a>
+            <a href="#histoire" class="nav-link">Qui Sommes-Nous</a>
+            <a href="#articles" class="nav-link">Nos Produits</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" class="search-bar" placeholder="🔍 Rechercher un article..." autocomplete="off">
+            <div class="autocomplete-dropdown" id="autocomplete-dropdown"></div>
+            <button class="search-btn">Rechercher</button>
+        </div>
+    </header>
+
+    <article class="dev">
+        <img src="image/1.jpg" alt="Salife Energy - Climatiseurs et Électroménagers" class="hero-image fade-in-up">
+        <h2 class="fade-in-up delay-1">Bienvenue chez Salife Energy</h2>
+        <p class="fade-in-up delay-2">Votre partenaire de confiance pour le confort électrique de votre maison. Climatiseurs, équipements
+            électriques et bien-être garanti !</p>
+    </article>
+
+    <section id="histoire" class="history-section">
+        <div class="history-container">
+            <h2 class="section-title">Notre Histoire</h2>
+            <div class="history-content">
+                <div class="history-text fade-in-left">
+                    <h3>Qui sommes-nous ?</h3>
+                    <p>Fondée en 2021, <b>Salife Energy & BTP</b> est une entreprise leader dans la distribution de
+                        solutions de confort électrique pour les habitations. Nous sommes dédiés à transformer vos
+                        maisons en espaces de bien-être et de confort.</p>
+                    <p>Au fil des années, nous avons gagné la confiance de milliers de clients en Afrique de l'Ouest
+                        grâce à la qualité de nos produits, nos prix compétitifs et notre excellent service après-vente.
+                    </p>
+                    <p>Notre mission est simple : <strong>rendre le confort électrique accessible à tous</strong>. Que
+                        ce soit pour refroidir votre maison les jours de chaleur, ou pour équiper votre intérieur
+                        d'appareils électriques modernes et fiables, Salife Energy est à vos côtés.</p>
+                    <div class="history-stats">
+                        <div class="stat counter-animate">
+                            <h4 data-count="10000">0</h4>
+                            <p>Clients satisfaits</p>
+                        </div>
+                        <div class="stat counter-animate">
+                            <h4 data-count="500">0</h4>
+                            <p>Produits disponibles</p>
+                        </div>
+                        <div class="stat counter-animate">
+                            <h4>24/7</h4>
+                            <p>Support client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="history-image fade-in-right">
+                    <img src="image/SA.jpg"  alt="Fondateur de Salife Energy" class="founder-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles" class="articles-section">
+        <h2 class="section-title">Nos Produits</h2>
+        <div class="articles-container">
+            <div class="article-card scale-in" data-type="climatiseur" style="animation-delay: 0.1s">
+                <img src="image/clime.jpg" alt="Climatiseur Réversible" class="article-image">
+                <span class="product-badge pulse">#1</span>
+                    <h3>Climatiseur</h3>
+
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Refroidissement et chauffage haute efficacité avec technologie inverter.</p>
+                <div class="article-price">À partir de <span>190,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="ventilateur" style="animation-delay: 0.2s">
+                <img src="image/dijonteurs.jpg" alt="Ventilateur Premium" class="article-image">
+                <span class="product-badge pulse">#2</span>
+                    <h3>Disjonteur</h3>
+
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Ventilation économique alimentée par panneau solaire, silence et faible consommation.</p>
+                <div class="article-price">À partir de <span>25,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="chauffage" style="animation-delay: 0.3s">
+                <img src="image/gaine.jpg" alt="Radiateur Électrique" class="article-image">
+                <span class="product-badge pulse">#3</span>
+                    <h3>Gaines Électriques</h3>
+
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Panneau PV monocristallin haute efficacité pour production d'énergie domestique.</p>
+                <div class="article-price">À partir de <span>12,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="deshumidificateur" style="animation-delay: 0.4s">
+                <img src="image/lu.jpg" alt="Déshumidificateur" class="article-image">
+                <span class="product-badge pulse">#4</span>
+                    <h3>Lustres</h3>
+
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Batterie AGM/Li-ion pour stockage d'énergie solaire, cycles profonds garantis.</p>
+                <div class="article-price">À partir de <span>25,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="purificateur" style="animation-delay: 0.5s">
+                <img src="image/ampoule.jpg" alt="Purificateur d'Air" class="article-image">
+                <span class="product-badge pulse">#5</span>
+                    <h3>Ampoules</h3>
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Onduleur hybride pour convertir la tension DC des panneaux en AC stable.</p>
+                <div class="article-price">À partir de <span>1,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="climatiseur-mural" style="animation-delay: 0.6s">
+                <img src="image/intr.jpg" alt="Climatiseur Mural" class="article-image">
+                <span class="product-badge pulse">#6</span>
+                    <h3>Interrupteteurs</h3>
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Unités murales à haute performance, rendement énergétique et design moderne.</p>
+                <div class="article-price">À partir de <span>1,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="ventilateur-plafonnier" style="animation-delay: 0.7s">
+                <img src="image/boi.jpg" alt="Ventilateur de Plafond" class="article-image">
+                <span class="product-badge pulse">#7</span>
+                    <h3>Boitier Carré</h3>
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Solution de ventilation alimentée par énergie solaire pour confort sans facture élevée.</p>
+                <div class="article-price">À partir de <span>12,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="radiateur-convecteur" style="animation-delay: 0.8s">
+                <img src="image/cable.jpg" alt="Radiateur Convecteur" class="article-image">
+                <span class="product-badge pulse">#8</span>
+                    <h3>Cables</h3>
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Régulateur MPPT/ PWM pour optimiser la charge des batteries et protéger l'installation.</p>
+                <div class="article-price">À partir de <span>12,000 FCFA</span></div>
+            </div>
+            <div class="article-card scale-in" data-type="humidificateur" style="animation-delay: 0.9s">
+                <img src="5.jpg" alt="Humidificateur d'Air" class="article-image">
+                <span class="product-badge pulse">#9</span>
+                    <h3>Pompe Solaire pour Eau</h3>
+                    <button class="add-to-cart-btn glow-button" onclick="openModal(this)">Ajouter au panier</button>
+                <p>Pompe compacte alimentée par panneaux pour irrigation ou relevage d'eau.</p>
+                <div class="article-price">À partir de <span>25,000 FCFA</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Contactez-Nous</h2>
+        <div class="contact-content">
+            <div class="contact-info fade-in-left">
+                <h3>Informations de Contact</h3>
+                <p><strong>📍 Adresse :</strong> Douala, Cameroun</p>
+                <p><strong>📞 Téléphone :</strong> +237 675 968 341</p>
+                <p><strong>✉️ Email :</strong> contact@salife-energy.com</p>
+                <p><strong>⏰ Horaires :</strong> Lun-Sam : 8h-18h</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1Fe5wPUNxk" class="social-btn facebook bounce">
+                        <img src="image/facebook.jpg" alt="Facebook" style="width: 20px; height: 20px; margin-right: 8px; vertical-align: middle; border-radius: 3px;">
+                        Facebook
+                    </a>
+                    <a href="https://wa.me/237675968341" class="social-btn whatsapp bounce">
+                        <img src="image/watsapp.jpg" alt="WhatsApp" style="width: 20px; height: 20px; margin-right: 8px; vertical-align: middle; border-radius: 3px;">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form fade-in-right">
+                <h3>Envoyez-nous un Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn glow-button">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="panier" class="cart-section">
+        <h2>🛒 Votre Panier</h2>
+        <div id="cart-items"></div>
+        <div id="cart-total" class="cart-total">Total estimé : 0 FCFA</div>
+        <button id="checkout-btn" class="checkout-btn glow-button">Commander via WhatsApp</button>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Salife Energy & BTP</h3>
+                <p>Leader en solutions de confort électrique depuis 2021.</p>
+                <p>📍 Douala, Cameroun</p>
+                <p>📞 +237 675 968 341</p>
+            </div>
+            <div class="footer-section">
+                <h3>Nos Services</h3>
+                <div class="footer-services">
+                    <span>🌬️ Climatisation</span>
+                    <span>💡 Électricité</span>
+                    <span>☀️ Solaire</span>
+                    <span>🔧 Installation</span>
+                    <span>🛠️ Maintenance</span>
+                    <span>📦 Livraison</span>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Horaires</h3>
+                <p>Lundi - Samedi : 8h - 18h</p>
+                <p>Dimanche : Fermé</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1Fe5wPUNxk" class="social-btn facebook">
+                        <img src="image/facebook.jpg" alt="Facebook" style="width: 20px; height: 20px; margin-right: 8px; vertical-align: middle; border-radius: 3px;">
+                        Facebook
+                    </a>
+                    <a href="https://wa.me/237675968341" class="social-btn whatsapp">
+                        <img src="image/watsapp.jpg" alt="WhatsApp" style="width: 20px; height: 20px; margin-right: 8px; vertical-align: middle; border-radius: 3px;">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Salife Energy & BTP - Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <!-- Modal pour ajouter au panier -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-product-name">Produit</h2>
+            <p id="modal-product-description">Description du produit</p>
+            <div class="modal-quantity">
+                <label>Quantité:</label>
+                <input type="number" id="modal-quantity" value="1" min="1">
+            </div>
+            <button id="modal-add-to-cart" class="add-to-cart-btn glow-button">Ajouter au panier</button>
+        </div>
+    </div>
+
+    <!-- Modal panier -->
+    <div id="cart-modal" class="modal cart-modal">
+        <div class="modal-content cart-content">
+            <span class="close">&times;</span>
+            <h2>🛒 Votre Panier</h2>
+            <div id="modal-cart-items"></div>
+            <div id="modal-cart-total" class="cart-total">Total estimé : 0 FCFA</div>
+            <button class="checkout-btn glow-button" onclick="checkoutViaWhatsApp()">Commander via WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Modal pour agrandir les images -->
+    <div id="image-modal" class="modal image-modal">
+        <span class="close" id="image-modal-close">&times;</span>
+        <img id="image-modal-img" src="" alt="">
+        <div id="image-modal-caption"></div>
+    </div>
+
+    <script>
+        let cart = [];
+        let currentProductPrice = 0;
+        let currentCard = null;
+
+        function addToCart(product, price, quantity) {
+            cart.push({ product, price: parseInt(price), quantity: parseInt(quantity) });
+            updateCartDisplay();
+            
+            // Animation de confirmation
+            showNotification('✅ Produit ajouté au panier !');
+        }
+
+        function updateCartDisplay() {
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            cartItems.innerHTML = '';
+            let total = 0;
+            cart.forEach((item, index) => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'cart-item fade-in-up';
+                itemDiv.innerHTML = `
+                    <span>${item.product} x ${item.quantity}</span>
+                    <input type="number" value="${item.quantity}" min="1" onchange="updateQuantity(${index}, this.value)">
+                    <button onclick="removeFromCart(${index})" class="remove-btn">Supprimer</button>
+                    <span>${(item.price * item.quantity).toLocaleString()} FCFA</span>
+                `;
+                cartItems.appendChild(itemDiv);
+                total += item.price * item.quantity;
+            });
+            cartTotal.textContent = `Total estimé : ${total.toLocaleString()} FCFA`;
+        }
+
+        function updateQuantity(index, newQuantity) {
+            cart[index].quantity = parseInt(newQuantity) || 1;
+            updateCartDisplay();
+        }
+
+        function openModal(button) {
+            currentCard = button.closest('.article-card');
+            const productName = currentCard.querySelector('h3').textContent;
+            const productDesc = currentCard.querySelector('p').textContent;
+            const productPriceRaw = currentCard.querySelector('.article-price span').textContent;
+            const productPrice = parseInt(productPriceRaw.replace(/[^0-9]/g, ''), 10);
+
+            document.getElementById('modal-product-name').textContent = productName;
+            document.getElementById('modal-product-description').textContent = productDesc;
+            currentProductPrice = productPrice;
+            document.getElementById('product-modal').style.display = 'block';
+        }
+
+        document.querySelector('#product-modal .close').onclick = function () {
+            document.getElementById('product-modal').style.display = 'none';
+        };
+
+        document.getElementById('modal-add-to-cart').onclick = function () {
+            const productName = document.getElementById('modal-product-name').textContent;
+            const quantity = parseInt(document.getElementById('modal-quantity').value);
+
+            addToCart(productName, currentProductPrice, quantity);
+            document.getElementById('product-modal').style.display = 'none';
+            document.getElementById('modal-quantity').value = 1;
+        };
+
+        window.onclick = function (event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        };
+
+        function updateModalCartDisplay() {
+            const modalCartItems = document.getElementById('modal-cart-items');
+            const modalCartTotal = document.getElementById('modal-cart-total');
+            modalCartItems.innerHTML = '';
+            let total = 0;
+            cart.forEach((item, index) => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'cart-item fade-in-up';
+                itemDiv.innerHTML = `
+                    <span>${item.product}</span>
+                    <div class="quantity-controls">
+                        <button onclick="changeQuantity(${index}, -1)" class="qty-btn">-</button>
+                        <input type="number" value="${item.quantity}" min="1" readonly class="qty-input">
+                        <button onclick="changeQuantity(${index}, 1)" class="qty-btn">+</button>
+                    </div>
+                    <span>${(item.price * item.quantity).toLocaleString()} FCFA</span>
+                    <button onclick="removeFromCart(${index})" class="remove-btn">Supprimer</button>
+                `;
+                modalCartItems.appendChild(itemDiv);
+                total += item.price * item.quantity;
+            });
+            modalCartTotal.textContent = `Total estimé : ${total.toLocaleString()} FCFA`;
+        }
+
+        function addToCart(product, price, quantity) {
+            const existingItem = cart.find(item => item.product === product);
+            if (existingItem) {
+                existingItem.quantity += quantity;
+            } else {
+                cart.push({ product, price: parseInt(price), quantity });
+            }
+            updateCartDisplay();
+            
+            // Animation de confirmation
+            showNotification('✅ Produit ajouté au panier !');
+        }
+
+        function openCartModal() {
+            if (cart.length === 0) {
+                alert('Votre panier est vide.');
+                return;
+            }
+            updateModalCartDisplay();
+            document.getElementById('cart-modal').style.display = 'block';
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartDisplay();
+            showNotification('🗑️ Produit retiré du panier');
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animation des compteurs
+            const counters = document.querySelectorAll('.counter-animate h4');
+            const observerOptions = {
+                threshold: 0.5
+            };
+
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = entry.target;
+                        const count = parseInt(target.getAttribute('data-count'));
+                        if (count) {
+                            animateCounter(target, count);
+                            counterObserver.unobserve(target);
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            counters.forEach(counter => {
+                if (counter.hasAttribute('data-count')) {
+                    counterObserver.observe(counter);
+                }
+            });
+
+            function animateCounter(element, target) {
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        element.textContent = target.toLocaleString() + '+';
+                        clearInterval(timer);
+                    } else {
+                        element.textContent = Math.floor(current).toLocaleString();
+                    }
+                }, 30);
+            }
+
+            // Animation au scroll
+            const animatedElements = document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right, .scale-in');
+            const scrollObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            animatedElements.forEach(el => scrollObserver.observe(el));
+
+            // Collecter tous les noms de produits
+            const articleCards = document.querySelectorAll('.article-card');
+            const productNames = Array.from(articleCards).map(card => card.querySelector('h3').textContent.trim());
+
+            // Fonction de recherche automatique
+            const searchBar = document.querySelector('.search-bar');
+            const autocompleteDropdown = document.getElementById('autocomplete-dropdown');
+
+            function showSuggestions(suggestions) {
+                autocompleteDropdown.innerHTML = '';
+                if (suggestions.length > 0) {
+                    suggestions.forEach(suggestion => {
+                        const suggestionItem = document.createElement('div');
+                        suggestionItem.className = 'autocomplete-item';
+                        suggestionItem.textContent = suggestion;
+                        suggestionItem.addEventListener('click', () => {
+                            searchBar.value = suggestion;
+                            autocompleteDropdown.innerHTML = '';
+                            const event = new Event('input');
+                            searchBar.dispatchEvent(event);
+                        });
+                        autocompleteDropdown.appendChild(suggestionItem);
+                    });
+                    autocompleteDropdown.style.display = 'block';
+                } else {
+                    autocompleteDropdown.style.display = 'none';
+                }
+            }
+
+            searchBar.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase().trim();
+                if (searchTerm.length > 0) {
+                    const suggestions = productNames.filter(name => name.toLowerCase().includes(searchTerm)).slice(0, 5);
+                    showSuggestions(suggestions);
+                } else {
+                    autocompleteDropdown.style.display = 'none';
+                }
+                articleCards.forEach(card => {
+                    const productName = card.querySelector('h3').textContent.toLowerCase();
+                    if (productName.includes(searchTerm)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+
+            document.addEventListener('click', function(e) {
+                if (!searchBar.contains(e.target) && !autocompleteDropdown.contains(e.target)) {
+                    autocompleteDropdown.style.display = 'none';
+                }
+            });
+
+        function checkoutViaWhatsApp() {
+            let message = 'Bonjour! 👋\n\nJe souhaite commander :\n';
+            let total = 0;
+            cart.forEach(item => {
+                message += `- ${item.product} x ${item.quantity}\n`;
+                total += item.price * item.quantity;
+            });
+            message += `\nTotal estimé : ${total.toLocaleString()} FCFA\n\nMerci!`;
+            const whatsappUrl = `https://wa.me/237675968341?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            document.getElementById('cart-modal').style.display = 'none';
+        }
+
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value;
+                    const email = document.getElementById('email').value;
+                    const message = document.getElementById('message').value;
+                    const whatsappMessage = `Bonjour! 👋\n\nJe m'appelle ${name}.\nEmail: ${email}\n\nQuestion: ${message}\n\nMerci!`;
+                    const whatsappUrl = `https://wa.me/237675968341?text=${encodeURIComponent(whatsappMessage)}`;
+                    window.open(whatsappUrl, '_blank');
+                    contactForm.reset();
+                    showNotification('✅ Message envoyé !');
+                });
+            }
+
+            const imageModal = document.getElementById('image-modal');
+            const imageModalImg = document.getElementById('image-modal-img');
+            const imageModalCaption = document.getElementById('image-modal-caption');
+            const imageModalClose = document.getElementById('image-modal-close');
+
+            document.querySelectorAll('.article-image').forEach(img => {
+                img.style.cursor = 'pointer';
+                img.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    imageModalImg.src = this.src;
+                    imageModalImg.alt = this.alt || '';
+                    imageModalCaption.textContent = this.alt || '';
+                    imageModal.style.display = 'flex';
+                });
+            });
+
+            function closeImageModal() {
+                imageModal.style.display = 'none';
+                imageModalImg.src = '';
+                imageModalCaption.textContent = '';
+            }
+
+            imageModalClose.addEventListener('click', closeImageModal);
+            imageModal.addEventListener('click', function (e) {
+                if (e.target === imageModal) {
+                    closeImageModal();
+                }
+            });
+
+            document.getElementById('checkout-btn').addEventListener('click', () => {
+                if (cart.length === 0) {
+                    alert('Votre panier est vide.');
+                    return;
+                }
+                let message = 'Bonjour! 👋\n\nJe souhaite commander :\n';
+                let total = 0;
+                cart.forEach(item => {
+                    message += `- ${item.product} x ${item.quantity}\n`;
+                    total += item.price * item.quantity;
+                });
+                message += `\nTotal estimé : ${total.toLocaleString()} FCFA\n\nMerci!`;
+                const whatsappUrl = `https://wa.me/237675968341?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+        });
+    </script>
+</body>
+
+</html>
